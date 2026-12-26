@@ -1,0 +1,3 @@
+- data/ : CSV file
+- notebooks/ : analysis notebook
+- reports/ " results
