@@ -1,0 +1,4 @@
+column,missing_before,action,reason
+name,2,mode,Categorical/text missing values; mode preserves the common category
+salary,1,median,Numeric missing values; median is robust to extreme values
+city,1,mode,Categorical/text missing values; mode preserves the common category

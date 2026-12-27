@@ -1,0 +1,3 @@
+column,iqr_outliers,decision
+id,0,leave unchanged; no IQR outliers detected
+salary,0,leave unchanged; no IQR outliers detected
